@@ -1,0 +1,89 @@
+.xp-bar-container {
+    background: var(--bg-card);
+    backdrop-filter: var(--glass-blur);
+    border-radius: var(--radius-xl);
+    border: var(--glass-border);
+    padding: var(--space-4);
+}
+
+.xp-bar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--space-3);
+}
+
+.xp-bar-level {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+}
+
+.xp-bar-level-badge {
+    padding: var(--space-1) var(--space-3);
+    background: var(--level-gradient);
+    color: white;
+    font-size: var(--text-sm);
+    font-weight: var(--font-bold);
+    border-radius: var(--radius-md);
+}
+
+.xp-bar-title {
+    font-weight: var(--font-semibold);
+    color: var(--text-primary);
+}
+
+.xp-bar-xp {
+    font-size: var(--text-sm);
+    color: var(--text-secondary);
+}
+
+.xp-bar-max {
+    color: var(--accent-warning);
+    font-weight: var(--font-bold);
+}
+
+.xp-bar-track {
+    position: relative;
+    height: 12px;
+    background: var(--bg-tertiary);
+    border-radius: var(--radius-full);
+    overflow: hidden;
+}
+
+.xp-bar-fill {
+    height: 100%;
+    background: var(--xp-gradient);
+    border-radius: var(--radius-full);
+}
+
+.xp-bar-glow {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+    animation: shimmer 2s infinite;
+    pointer-events: none;
+}
+
+@keyframes shimmer {
+    0% {
+        transform: translateX(-100%);
+    }
+
+    100% {
+        transform: translateX(100%);
+    }
+}
+
+.xp-bar-total {
+    margin-top: var(--space-2);
+    font-size: var(--text-xs);
+    color: var(--text-tertiary);
+    text-align: right;
+}
+
+.xp-bar-total strong {
+    color: var(--text-secondary);
+}

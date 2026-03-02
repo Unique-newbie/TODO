@@ -1,0 +1,26 @@
+.toast-icon {
+    font-size: var(--text-lg);
+    line-height: 1;
+}
+
+.toast-message {
+    font-size: var(--text-sm);
+    font-weight: var(--font-medium);
+    color: var(--text-primary);
+}
+
+.toast-success .toast-icon {
+    color: var(--accent-success);
+}
+
+.toast-error .toast-icon {
+    color: var(--accent-danger);
+}
+
+.toast-warning .toast-icon {
+    color: var(--accent-warning);
+}
+
+.toast-info .toast-icon {
+    color: var(--accent-info);
+}

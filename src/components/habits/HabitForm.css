@@ -1,0 +1,93 @@
+.habit-form {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+}
+
+.habit-form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-4);
+}
+
+@media (max-width: 480px) {
+    .habit-form-row {
+        grid-template-columns: 1fr;
+    }
+}
+
+.habit-icon-picker {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+}
+
+.habit-icon-btn {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.25rem;
+    background: var(--bg-tertiary);
+    border: 2px solid transparent;
+    border-radius: var(--radius-lg);
+    cursor: pointer;
+    transition: all var(--transition-fast);
+}
+
+.habit-icon-btn:hover {
+    background: var(--bg-secondary);
+}
+
+.habit-icon-btn.selected {
+    border-color: var(--primary-start);
+    background: rgba(102, 126, 234, 0.2);
+}
+
+.habit-color-input {
+    height: 44px;
+    padding: var(--space-1);
+    cursor: pointer;
+}
+
+.habit-days-picker {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+}
+
+.habit-day-btn {
+    padding: var(--space-2) var(--space-3);
+    font-size: var(--text-sm);
+    font-weight: var(--font-medium);
+    color: var(--text-secondary);
+    background: var(--bg-tertiary);
+    border: 2px solid transparent;
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    transition: all var(--transition-fast);
+}
+
+.habit-day-btn:hover {
+    color: var(--text-primary);
+}
+
+.habit-day-btn.selected {
+    color: white;
+    background: var(--primary-gradient);
+    border-color: transparent;
+}
+
+.habit-form-toggle {
+    padding: var(--space-3);
+    background: var(--bg-tertiary);
+    border-radius: var(--radius-lg);
+}
+
+.habit-form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: var(--space-3);
+    margin-top: var(--space-2);
+}

@@ -1,0 +1,38 @@
+.theme-toggle {
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    display: flex;
+}
+
+.theme-toggle-track {
+    width: 52px;
+    height: 28px;
+    border-radius: var(--radius-full);
+    display: flex;
+    align-items: center;
+    padding: 3px;
+    border: 1px solid var(--border-medium);
+    transition: border-color var(--transition-fast);
+}
+
+.theme-toggle:hover .theme-toggle-track {
+    border-color: var(--border-heavy);
+}
+
+.theme-toggle-thumb {
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background: var(--primary-gradient);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    box-shadow: 0 2px 6px rgba(99, 102, 241, 0.3);
+}
+
+.theme-toggle-thumb svg {
+    stroke-width: 2.5;
+}
